@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows 11</title>
+</head>
+
+<body>
+
+    <div class="win-overlay">
+        <div class="content-container">
+            <button class="back-button">
+                <svg viewBox="0 0 24 24">
+                    <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" />
+                </svg>
+            </button>
+            <h1 class="main-heading">Datorn startas om</h1>
+            <p class="sub-heading">Om du går tillbaka kan du spara ditt arbete, men dessa program stängs av ändå:</p>
+            <div class="app-list">
+                <div class="app-item">
+                    <div class="app-icon word-icon">
+                    </div>
+                    <div class="app-details">
+                        <span class="app-name">Microsoft Word</span>
+                        <span class="app-status">Det här programmet hindrar datorn från att startas om.</span>
+                    </div>
+                </div>
+
+                <div class="app-item">
+                    <div class="app-icon notepad-icon"></div>
+                    <div class="app-details">
+                        <span class="app-name">Anteckningar (Osparat dokument)</span>
+                        <span class="app-status">Det här programmet förhindrar avstängning.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="win-btn primary-btn">Starta om ändå</button>
+                <button class="win-btn secondary-btn">Avbryt</button>
+            </div>
+
+        </div>
+    </div>
+    <b display="hidden">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Impedit officiis a tempora, est ea enim voluptatum, quae atque expedita error veritatis natus mollitia, eos laborum magni velit nostrum eaque tenetur!</b>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body,
+        html {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .win-overlay {
+            width: 100vw;
+            height: 100vh;
+            background-color: #0078d4;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .content-container {
+            width: 100%;
+            max-width: 680px;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        .back-button {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 35px;
+            transition: all 0.2s ease;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 1);
+        }
+
+        .back-button svg {
+            width: 20px;
+            height: 20px;
+            fill: #ffffff;
+        }
+
+        .main-heading {
+            font-size: 2.2rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+        }
+
+        .sub-heading {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 40px;
+        }
+
+        .app-list {
+            margin-bottom: 50px;
+        }
+
+        .app-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .app-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 4px;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .word-icon {
+            background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Microsoft_Office_Word_%282019%E2%80%932025%29.svg/1280px-Microsoft_Office_Word_%282019%E2%80%932025%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail");
+            background-size: cover;
+        }
+
+        .notepad-icon {
+            background: #0067b8;
+            position: relative;
+        }
+
+        .app-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .app-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .app-status {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+        }
+
+        .win-btn {
+            padding: 8px 24px;
+            font-size: 0.95rem;
+            border-radius: 4px;
+            cursor: pointer;
+            border: none;
+            transition: background 0.15s ease;
+        }
+
+        .primary-btn {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .primary-btn:hover {
+            background-color: #e5e5e5;
+        }
+
+        .secondary-btn {
+            background-color: rgba(0, 0, 0, 0.2);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .secondary-btn:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.97);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</body>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+<style></style>
+</html>
